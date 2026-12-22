@@ -148,9 +148,9 @@ article h1 > span {
 /* Frame and outer text adjustments */
 main {
   position:relative;
-  --corner-size:1.10;
-  --verse-shift:-1.55cqw;
-  --closing-shift:1.45cqw;
+  --corner-size: 1.10;
+--verse-shift: -2.50cqw;
+--closing-shift: 2.50cqw;
 }
 blockquote {position:relative; top:var(--verse-shift)}
 footer {position:relative; top:var(--closing-shift)}
@@ -172,6 +172,15 @@ article {position:relative}
 .details time:first-of-type svg {
   margin-top: 1.2cqw;
   margin-bottom: 1.2cqw;
+}
+/* Move entire date section left */
+.details > time:first-of-type {
+  transform: translateX(-3.5cqw);
+}
+
+/* Move entire time section right */
+.details > time:last-of-type {
+  transform: translateX(3.5cqw);
 }
 </style>
 <script>
