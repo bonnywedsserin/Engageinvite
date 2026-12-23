@@ -106,10 +106,15 @@ main:after{transform-origin:right bottom;mask-image:radial-gradient(ellipse 56% 
 .fly:before,.fly:after{transform:scale(.51)}
 header,.motto,.thread{position:absolute;left:0;width:100%;top:24%;transform:translateY(-50%);transition:opacity .5s;pointer-events:none}
 small{font:normal 2.85cqw Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#70421a}
-header h1{font-weight:400;line-height:1.05;font-size:12cqw;margin:2cqh 0 0}
-i{color:#99631d;font-size:.8em}
+@font-face{font-family:"Great Vibes";src:url(GreatVibes.ttf) format("truetype");font-weight:400}
+header h1{font-family:C,serif;font-weight:400;line-height:1.05;font-size:12cqw;margin:2cqh 0 0}
+i{font-family:C,serif;font-weight:400;color:#99631d;font-size:.8em}
 .thread{top:49%;filter:drop-shadow(0 .4cqw .3cqw #73421450)}
 .motto{top:74%;font:italic 5.7cqw C,serif}
+main:not(.weave) .thread g[stroke="#865213"]{stroke-width:6.24}
+main:not(.weave) .thread g[stroke="url(#gold)"]{stroke-width:5.33}
+main:not(.weave) .thread g[stroke="#fff4b9"]{stroke-width:.845}
+.thread g[stroke]{transition:stroke-width .45s}
 .weave header,.weave .motto{opacity:0}
 .thread{z-index:2;transition:top 1.2s ease-in-out,transform 1.2s ease-in-out}
 .fly .thread{top:var(--target);transform:translateY(-50%) scale(.285);filter:drop-shadow(0 .15cqw .15cqw #73421435)}
@@ -117,11 +122,11 @@ i{color:#99631d;font-size:.8em}
 .fly .thread g[stroke="url(#gold)"]{stroke-width:4.6}
 article{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:6cqw 6cqw 7cqw;gap:.5cqw;font: min(3.84cqw,2.12cqh)/1.18 CardBask,Baskerville,serif;opacity:0;transition:opacity .9s .72s}
 article>*{flex:none}
-article h1,article h2{font:400 9.6cqw/1 C,serif;margin:0}
-blockquote{font-size:.97em;max-width:79%;text-wrap:balance}
-.intro{font-size:.91em;letter-spacing:.045em}
+article h1,article h2{font:700 9.4cqw/1.02 "Great Vibes",cursive;margin:0}
+blockquote{font-size:.90em;max-width:79%;text-wrap:balance}
+.intro{margin-top:1.8cqw;font-size:.91em;letter-spacing:.045em}
 .family strong{font-size:1.06em}
-.slot{height:11.4cqw;width:100%;display:flex;align-items:center;justify-content:space-between;max-width:50cqw}
+.slot{height:9.6cqw;width:100%;display:flex;align-items:center;justify-content:space-between;max-width:50cqw}
 .slot:before,.slot:after{content:"";width:14cqw;height:1px;background:linear-gradient(90deg,transparent,#bf8c47)}
 .slot:after{transform:rotate(180deg)}
 article>p:not([class]){text-wrap:balance;max-width:97%}
@@ -129,13 +134,16 @@ article>p:not([class]){text-wrap:balance;max-width:97%}
 .details img{mix-blend-mode:multiply}
 .details time:last-child{padding-top:4.5cqw}
 .details time:last-child svg{transform:scale(1.27)}
-footer{font-size:.9em}
+footer{font-size:.9em;transform:translateY(2cqw)}
 #again{position:absolute;bottom:1.5%;left:1.8%;background:none;border:0;font:normal 5cqw/1 Georgia,serif;cursor:pointer;color:#805524;width:11cqw;height:11cqw;visibility:hidden}
 .fly article{opacity:1}
 .done #again{visibility:visible}
 .reset *,.reset:before,.reset:after{transition:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
-.details .day,.details .hour{position:relative;top:-.14em}.done .thread{transition:none}
+.details .day,.details .hour{position:relative;top:-.14em}
+.amp{font:italic 400 8cqw/1 Baskerville,CardBask,serif;color:#a46e21;opacity:0;transform:scale(.84)}
+.done .thread{opacity:0;transition:opacity 1.6s ease-in-out 1s}
+.done .amp{opacity:1;transform:scale(1);transition:opacity 1.6s ease-in-out 1s,transform 1.6s ease-in-out 1s}
 </style></head><body><main>
 <header><small>The engagement of</small><h1>Serin <i>&amp;</i> Bonny</h1></header>
 <svg class="thread" viewBox="0 0 400 240" aria-hidden="true">
@@ -160,7 +168,7 @@ footer{font-size:.9em}
       <h1 >Serin Sebastian </h1>
       <p class="family"><strong>D/o&nbsp;Mr. V.V. Sebastian &amp; Mrs. Mary Sebastian</strong>
         Valiyapadathu House, Kalamassery, Ernakulam</p>
-        <div class="slot" role="img" aria-label="and"></div><h2>Bonny Tom Mathew</h2>
+        <div class="slot" role="img" aria-label="and"><span class="amp" aria-hidden="true">&amp;</span></div><h2>Bonny Tom Mathew</h2>
       <p class="family"><strong>S/o&nbsp;Mr. Mathew V.T. &amp; Mrs. Gigimol Thomas</strong>
         Vattachal House, Thengana, Changanacherry</p>
         <p>warmly request the honour of your presence as we begin our life together in the presence of God and exchange our betrothal vows.</p>
