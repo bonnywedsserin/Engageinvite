@@ -111,16 +111,22 @@ header h1{font-family:C,serif;font-weight:400;line-height:1.05;font-size:12cqw;m
 i{font-family:C,serif;font-weight:400;color:#99631d;font-size:.8em}
 .thread{top:49%;filter:drop-shadow(0 .4cqw .3cqw #73421450)}
 .motto{top:74%;font:italic 5.7cqw C,serif}
+main:not(.weave) .thread{
+ filter:saturate(.72) contrast(.91) brightness(1.055)
+   drop-shadow(-.12cqw .24cqw .18cqw rgba(101,63,27,.23))
+   drop-shadow(-.4cqw .85cqw .78cqw rgba(116,76,37,.24));
+ opacity:.91;
+}
 main:not(.weave) .thread g[stroke="#865213"]{stroke-width:6.24}
 main:not(.weave) .thread g[stroke="url(#gold)"]{stroke-width:5.33}
 main:not(.weave) .thread g[stroke="#fff4b9"]{stroke-width:.845}
 .thread g[stroke]{transition:stroke-width .45s}
 .weave header,.weave .motto{opacity:0}
-.thread{z-index:2;transition:top 1.2s ease-in-out,transform 1.2s ease-in-out}
-.fly .thread{top:var(--target);transform:translateY(-50%) scale(.285);filter:drop-shadow(0 .15cqw .15cqw #73421435)}
+.thread{z-index:2;transition:top 1.2s ease-in-out,transform 1.2s ease-in-out,filter .55s ease,opacity .55s ease}
+.fly .thread{top:var(--target);transform:translateY(-50%) scale(.23);filter:drop-shadow(0 .15cqw .15cqw #73421435)}
 .fly .thread g[stroke="#865213"]{stroke-width:5.2}
 .fly .thread g[stroke="url(#gold)"]{stroke-width:4.6}
-article{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:6cqw 6cqw 7cqw;gap:.5cqw;font: min(3.84cqw,2.12cqh)/1.18 CardBask,Baskerville,serif;opacity:0;transition:opacity .9s .72s}
+article{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:6cqw 6cqw 7cqw;gap:.5cqw;font: min(3.84cqw,2.12cqh)/1.18 CardBask,Baskerville,serif;opacity:0;transition:opacity .9s 1.2s}
 article>*{flex:none}
 article h1,article h2{font:700 9.4cqw/1.02 "Great Vibes",cursive;margin:0}
 blockquote{font-size:.90em;max-width:79%;text-wrap:balance}
@@ -133,8 +139,15 @@ article>p:not([class]){text-wrap:balance;max-width:97%}
 .details{margin:1cqw 0}
 .details img{mix-blend-mode:multiply}
 .details time:last-child{padding-top:4.5cqw}
-.details time:last-child svg{transform:scale(1.27)}
-footer{font-size:.9em;transform:translateY(2cqw)}
+.details time:last-child svg{transform:scale(1.47)}
+.prayer{transform:translateY(2cqw)}
+footer{font-size:.9em;transform:translateY(4cqw)}
+article>.intro,article>h1,article>h1+.family{transform:translateY(1.45cqw)}
+article>h2,article>h2+.family{transform:translateY(-1.45cqw)}
+@container (min-aspect-ratio: 3/5){
+ article>.intro,article>h1,article>h1+.family{transform:translateY(.8cqw)}
+ article>h2,article>h2+.family{transform:translateY(-.8cqw)}
+}
 #again{position:absolute;bottom:1.5%;left:1.8%;background:none;border:0;font:normal 5cqw/1 Georgia,serif;cursor:pointer;color:#805524;width:11cqw;height:11cqw;visibility:hidden}
 .fly article{opacity:1}
 .done #again{visibility:visible}
@@ -171,7 +184,7 @@ footer{font-size:.9em;transform:translateY(2cqw)}
         <div class="slot" role="img" aria-label="and"><span class="amp" aria-hidden="true">&amp;</span></div><h2>Bonny Tom Mathew</h2>
       <p class="family"><strong>S/o&nbsp;Mr. Mathew V.T. &amp; Mrs. Gigimol Thomas</strong>
         Vattachal House, Thengana, Changanacherry</p>
-        <p>warmly request the honour of your presence as we begin our life together in the presence of God and exchange our betrothal vows.</p>
+        <p>Warmly request the honour of your presence as we begin our life together in the presence of God and exchange our betrothal vows.</p>
       <div class="details">
         <time datetime="2027-01-23">
           <span class="weekday">Saturday</span>
